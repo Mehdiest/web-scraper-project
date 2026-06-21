@@ -1,0 +1,16 @@
+base_url: "https://books.toscrape.com/catalogue/page-{}.html"
+
+pages:
+  start: 1
+  end: 2
+
+request:
+  timeout: 10
+  retries: 3
+
+database:
+  path: "data/books.db"
+
+logging:
+  level: "INFO"
+  file: "app.log"

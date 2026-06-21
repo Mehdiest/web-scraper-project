@@ -1,0 +1,102 @@
+2026-06-21 21:17:49 | INFO | logger | Logger initialized successfully
+2026-06-21 21:17:49 | INFO | run_smoke_test | === SMOKE TEST STARTED ===
+2026-06-21 21:17:49 | INFO | database | Database initialized
+2026-06-21 21:17:49 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:18:00 | WARNING | scraper | Fetch failed (attempt 1): HTTPSConnectionPool(host='books.toscrape.com', port=443): Max retries exceeded with url: /catalogue/page-1.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000025403114860>, 'Connection to books.toscrape.com timed out. (connect timeout=10)'))
+2026-06-21 21:18:00 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 2)
+2026-06-21 21:18:10 | WARNING | scraper | Fetch failed (attempt 2): HTTPSConnectionPool(host='books.toscrape.com', port=443): Max retries exceeded with url: /catalogue/page-1.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000025403114C20>, 'Connection to books.toscrape.com timed out. (connect timeout=10)'))
+2026-06-21 21:18:10 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 3)
+2026-06-21 21:18:41 | INFO | logger | Logger initialized successfully
+2026-06-21 21:18:41 | INFO | run_smoke_test | === SMOKE TEST STARTED ===
+2026-06-21 21:18:41 | INFO | database | Database initialized
+2026-06-21 21:18:41 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:18:43 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 0: could not convert string to float: 'Â51.77'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 1: could not convert string to float: 'Â53.74'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 2: could not convert string to float: 'Â50.10'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 3: could not convert string to float: 'Â47.82'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 4: could not convert string to float: 'Â54.23'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 5: could not convert string to float: 'Â22.65'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 6: could not convert string to float: 'Â33.34'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 7: could not convert string to float: 'Â17.93'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 8: could not convert string to float: 'Â22.60'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 9: could not convert string to float: 'Â52.15'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 10: could not convert string to float: 'Â13.99'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 11: could not convert string to float: 'Â20.66'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 12: could not convert string to float: 'Â17.46'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 13: could not convert string to float: 'Â52.29'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 14: could not convert string to float: 'Â35.02'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 15: could not convert string to float: 'Â57.25'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 16: could not convert string to float: 'Â23.88'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 17: could not convert string to float: 'Â37.59'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 18: could not convert string to float: 'Â51.33'
+2026-06-21 21:18:43 | WARNING | parser | Parse error on item 19: could not convert string to float: 'Â45.17'
+2026-06-21 21:18:43 | INFO | parser | Parsed 0 items successfully
+2026-06-21 21:18:43 | ERROR | run_smoke_test | Parse failed in smoke test
+2026-06-21 21:21:11 | INFO | logger | Logger initialized successfully
+2026-06-21 21:21:11 | INFO | run_smoke_test | === SMOKE TEST STARTED ===
+2026-06-21 21:21:11 | INFO | database | Database initialized
+2026-06-21 21:21:11 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:21:25 | INFO | logger | Logger initialized successfully
+2026-06-21 21:21:25 | INFO | run_smoke_test | === SMOKE TEST STARTED ===
+2026-06-21 21:21:25 | INFO | database | Database initialized
+2026-06-21 21:21:25 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:21:26 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 21:21:26 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:21:26 | INFO | database | Inserted book: A Light in the Attic
+2026-06-21 21:21:26 | INFO | run_smoke_test | Smoke test OK - 20 books parsed
+2026-06-21 21:21:26 | INFO | run_smoke_test | === SMOKE TEST COMPLETED SUCCESSFULLY ===
+2026-06-21 21:25:32 | INFO | logger | Logger initialized successfully
+2026-06-21 21:25:32 | INFO | run_pipeline | === PIPELINE STARTED ===
+2026-06-21 21:25:32 | INFO | database | Database initialized
+2026-06-21 21:25:32 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:25:46 | INFO | logger | Logger initialized successfully
+2026-06-21 21:25:46 | INFO | run_pipeline | === PIPELINE STARTED ===
+2026-06-21 21:25:46 | INFO | database | Database initialized
+2026-06-21 21:25:46 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:25:49 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 21:25:49 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:25:49 | INFO | database | Inserted book: A Light in the Attic
+2026-06-21 21:25:49 | INFO | database | Inserted book: Tipping the Velvet
+2026-06-21 21:25:49 | INFO | database | Inserted book: Soumission
+2026-06-21 21:25:49 | INFO | database | Inserted book: Sharp Objects
+2026-06-21 21:25:49 | INFO | database | Inserted book: Sapiens: A Brief History of Humankind
+2026-06-21 21:25:49 | INFO | database | Inserted book: The Requiem Red
+2026-06-21 21:25:49 | INFO | database | Inserted book: The Dirty Little Secrets of Getting Your Dream Job
+2026-06-21 21:25:49 | INFO | database | Inserted book: The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull
+2026-06-21 21:25:49 | INFO | database | Inserted book: The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics
+2026-06-21 21:25:49 | INFO | database | Inserted book: The Black Maria
+2026-06-21 21:25:49 | INFO | database | Inserted book: Starving Hearts (Triangular Trade Trilogy, #1)
+2026-06-21 21:25:49 | INFO | database | Inserted book: Shakespeare's Sonnets
+2026-06-21 21:25:49 | INFO | database | Inserted book: Set Me Free
+2026-06-21 21:25:49 | INFO | database | Inserted book: Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)
+2026-06-21 21:25:49 | INFO | database | Inserted book: Rip it Up and Start Again
+2026-06-21 21:25:49 | INFO | database | Inserted book: Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991
+2026-06-21 21:25:49 | INFO | database | Inserted book: Olio
+2026-06-21 21:25:49 | INFO | database | Inserted book: Mesaerion: The Best Science Fiction Stories 1800-1849
+2026-06-21 21:25:49 | INFO | database | Inserted book: Libertarianism for Beginners
+2026-06-21 21:25:49 | INFO | database | Inserted book: It's Only the Himalayas
+2026-06-21 21:25:49 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-2.html (Attempt 1)
+2026-06-21 21:25:51 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-06-21 21:25:51 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:25:51 | INFO | database | Inserted book: In Her Wake
+2026-06-21 21:25:51 | INFO | database | Inserted book: How Music Works
+2026-06-21 21:25:51 | INFO | database | Inserted book: Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More
+2026-06-21 21:25:51 | INFO | database | Inserted book: Chase Me (Paris Nights #2)
+2026-06-21 21:25:51 | INFO | database | Inserted book: Black Dust
+2026-06-21 21:25:51 | INFO | database | Inserted book: Birdsong: A Story in Pictures
+2026-06-21 21:25:51 | INFO | database | Inserted book: America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana
+2026-06-21 21:25:51 | INFO | database | Inserted book: Aladdin and His Wonderful Lamp
+2026-06-21 21:25:51 | INFO | database | Inserted book: Worlds Elsewhere: Journeys Around Shakespeare’s Globe
+2026-06-21 21:25:51 | INFO | database | Inserted book: Wall and Piece
+2026-06-21 21:25:51 | INFO | database | Inserted book: The Four Agreements: A Practical Guide to Personal Freedom
+2026-06-21 21:25:51 | INFO | database | Inserted book: The Five Love Languages: How to Express Heartfelt Commitment to Your Mate
+2026-06-21 21:25:51 | INFO | database | Inserted book: The Elephant Tree
+2026-06-21 21:25:51 | INFO | database | Inserted book: The Bear and the Piano
+2026-06-21 21:25:51 | INFO | database | Inserted book: Sophie's World
+2026-06-21 21:25:51 | INFO | database | Inserted book: Penny Maybe
+2026-06-21 21:25:51 | INFO | database | Inserted book: Maude (1883-1993):She Grew Up with the country
+2026-06-21 21:25:51 | INFO | database | Inserted book: In a Dark, Dark Wood
+2026-06-21 21:25:51 | INFO | database | Inserted book: Behind Closed Doors
+2026-06-21 21:25:51 | INFO | database | Inserted book: You can't bury them all: Poems
+2026-06-21 21:25:51 | INFO | run_pipeline | === PIPELINE COMPLETED ===
