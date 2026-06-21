@@ -100,3 +100,37 @@
 2026-06-21 21:25:51 | INFO | database | Inserted book: Behind Closed Doors
 2026-06-21 21:25:51 | INFO | database | Inserted book: You can't bury them all: Poems
 2026-06-21 21:25:51 | INFO | run_pipeline | === PIPELINE COMPLETED ===
+2026-06-21 21:50:30 | INFO | logger | Logger initialized successfully
+2026-06-21 21:50:31 | INFO | logger | Logger initialized successfully
+2026-06-21 21:51:00 | INFO | logger | Logger initialized successfully
+2026-06-21 21:51:01 | INFO | logger | Logger initialized successfully
+2026-06-21 21:52:20 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:52:31 | WARNING | scraper | Fetch failed (attempt 1): HTTPSConnectionPool(host='books.toscrape.com', port=443): Max retries exceeded with url: /catalogue/page-1.html (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000018099577620>, 'Connection to books.toscrape.com timed out. (connect timeout=10)'))
+2026-06-21 21:52:31 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 2)
+2026-06-21 21:52:34 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 21:52:34 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:52:34 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-2.html (Attempt 1)
+2026-06-21 21:52:35 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-06-21 21:52:35 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:52:36 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 21:52:38 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 21:52:38 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:52:38 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-2.html (Attempt 1)
+2026-06-21 21:52:39 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-06-21 21:52:39 | INFO | parser | Parsed 20 items successfully
+2026-06-21 21:54:51 | INFO | logger | Logger initialized successfully
+2026-06-21 21:54:54 | INFO | logger | Logger initialized successfully
+2026-06-21 21:55:21 | INFO | logger | Logger initialized successfully
+2026-06-21 21:55:22 | INFO | logger | Logger initialized successfully
+2026-06-21 21:55:45 | INFO | logger | Logger initialized successfully
+2026-06-21 21:55:46 | INFO | logger | Logger initialized successfully
+2026-06-21 22:05:21 | INFO | logger | Logger initialized successfully
+2026-06-21 22:05:21 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 22:05:42 | INFO | logger | Logger initialized successfully
+2026-06-21 22:05:42 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-1.html (Attempt 1)
+2026-06-21 22:05:46 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-1.html
+2026-06-21 22:05:46 | INFO | parser | Parsed 20 items successfully
+2026-06-21 22:05:46 | INFO | scraper | Fetching URL: https://books.toscrape.com/catalogue/page-2.html (Attempt 1)
+2026-06-21 22:05:47 | INFO | scraper | Successfully fetched: https://books.toscrape.com/catalogue/page-2.html
+2026-06-21 22:05:47 | INFO | parser | Parsed 20 items successfully
+2026-06-21 22:05:47 | INFO | run_pipeline_local | Pipeline completed with 40 items

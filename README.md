@@ -1,21 +1,21 @@
-# 📊 Web Scraping Data Pipeline
+# 🧩 Modular Scraping Pipeline
 
-A production-style, modular web scraping system built with Python.  
-The project demonstrates a full data pipeline from data extraction to storage with proper logging, configuration management, and error handling.
+A production-style Python-based data pipeline that extracts structured product data from a real e-commerce website and exposes it via both a REST API and a local execution pipeline.
 
 ---
 
 ## 🚀 Features
 
-- Config-driven architecture (YAML-based settings)
+- Modular architecture (separated layers)
 - Multi-page web scraping
-- Robust retry mechanism for network failures
-- Structured logging system (file + console)
-- SQLite database integration
-- Clean modular design (separation of concerns)
-- End-to-end pipeline execution
-- Smoke test for system validation
+- REST API using FastAPI
+- Local batch pipeline execution
+- Config-driven system (YAML-based)
+- Structured logging system
+- Pydantic-based data validation
+- Retry mechanism for network stability
+- Dual execution mode (API + CLI pipeline)
 
 ---
 
-## 🏗️ Project Structure
+## 🏗️ Architecture
